@@ -97,3 +97,5 @@ All implemented validation rules, including their: expected input format, failur
   - [LuhnChecksum](https://github.com/HarmonyIO/Validation/wiki/CreditCard#luhnchecksum)
   - [MasterCard](https://github.com/HarmonyIO/Validation/wiki/CreditCard#mastercard)
   - [Visa](https://github.com/HarmonyIO/Validation/wiki/CreditCard#visa)
+- [DataFormat](https://github.com/HarmonyIO/Validation/wiki/DataFormat)
+  - [Json](https://github.com/HarmonyIO/Validation/wiki/DataFormat#json)
