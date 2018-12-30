@@ -34,6 +34,11 @@
     - [Israel](#israel)
     - [Italy](#italy)
     - [Jordan](#jordan)
+    - [Kazakhstan](#kazakhstan)
+    - [Kosovo](#kosovo)
+    - [Kuwait](#kuwait)
+    - [Latvia](#latvia)
+    - [Lebanon](#lebanon)
 
 ## Albania
 
@@ -874,3 +879,124 @@ use HarmonyIO\Validation\Rule\BankAccount\Iban\Country\Jordan;
 - `Type.String` when the validated value is not a string
 - `BankAccount.Iban.Country.Jordan` when the validated value is not a valid Jordanian IBAN code
 - `BankAccount.Iban.Checksum` when the validated value's checksum digit is not valid
+
+## Kazakhstan
+
+Validates the input (`string`) to be a valid Kazakh IBAN code.
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\BankAccount\Iban\Country\Kazakhstan;
+
+(new Kazakhstan())->validate('KZ86125KZT5004100100');
+```
+
+### Failure reasons
+
+- `Type.String` when the validated value is not a string
+- `BankAccount.Iban.Country.Kazakhstan` when the validated value is not a valid Kazakh IBAN code
+- `BankAccount.Iban.Checksum` when the validated value's checksum digit is not valid
+
+## Kosovo
+
+Validates the input (`string`) to be a valid Kosovo IBAN code.
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\BankAccount\Iban\Country\Kosovo;
+
+(new Kosovo())->validate('XK051212012345678906');
+```
+
+### Failure reasons
+
+- `Type.String` when the validated value is not a string
+- `BankAccount.Iban.Country.Kosovo` when the validated value is not a valid Kosovo IBAN code
+- `BankAccount.Iban.Checksum` when the validated value's checksum digit is not valid
+
+## Kuwait
+
+Validates the input (`string`) to be a valid Kuwaiti IBAN code.
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\BankAccount\Iban\Country\Kuwait;
+
+(new Kuwait())->validate('KW81CBKU0000000000001234560101');
+```
+
+### Failure reasons
+
+- `Type.String` when the validated value is not a string
+- `BankAccount.Iban.Country.Kuwait` when the validated value is not a valid Kuwaiti IBAN code
+- `BankAccount.Iban.Checksum` when the validated value's checksum digit is not valid
+
+## Latvia
+
+Validates the input (`string`) to be a valid Latvian IBAN code.
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\BankAccount\Iban\Country\Latvia;
+
+(new Latvia())->validate('LV80BANK0000435195001');
+```
+
+### Failure reasons
+
+- `Type.String` when the validated value is not a string
+- `BankAccount.Iban.Country.Latvia` when the validated value is not a valid Latvian IBAN code
+- `BankAccount.Iban.Checksum` when the validated value's checksum digit is not valid
+
+## Lebanon
+
+Validates the input (`string`) to be a valid Lebanese IBAN code.
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\BankAccount\Iban\Country\Lebanon;
+
+(new Lebanon())->validate('LV80BANK0000435195001');
+```
+
+### Failure reasons
+
+- `Type.String` when the validated value is not a string
+- `BankAccount.Iban.Country.Lebanon` when the validated value is not a valid Lebanese IBAN code
+- `BankAccount.Iban.Checksum` when the validated value's checksum digit is not valid
+
