@@ -99,3 +99,6 @@ All implemented validation rules, including their: expected input format, failur
   - [Visa](https://github.com/HarmonyIO/Validation/wiki/CreditCard#visa)
 - [DataFormat](https://github.com/HarmonyIO/Validation/wiki/DataFormat)
   - [Json](https://github.com/HarmonyIO/Validation/wiki/DataFormat#json)
+- [Email](https://github.com/HarmonyIO/Validation/wiki/Email)
+  - [NativeEmailAddress](https://github.com/HarmonyIO/Validation/wiki/Email#nativeemailaddress)
+  - [RfcEmailAddress](https://github.com/HarmonyIO/Validation/wiki/Email#rfcemailaddress)
