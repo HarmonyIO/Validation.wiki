@@ -66,6 +66,9 @@
     - [Sweden](#sweden)
     - [Switzerland](#switzerland)
     - [Tunisia](#tunisia)
+    - [Turkey](#turkey)
+    - [UnitedArabEmirates](#unitedarabemirates)
+    - [UnitedKingdom](#unitedkingdom)
 
 ## Albania
 
@@ -1675,3 +1678,74 @@ use HarmonyIO\Validation\Rule\BankAccount\Iban\Country\Tunisia;
 - `BankAccount.Iban.Country.Tunisia` when the validated value is not a valid Tunisian IBAN code
 - `BankAccount.Iban.Checksum` when the validated value's checksum digit is not valid
 
+## Turkey
+
+Validates the input (`string`) to be a valid Turkish IBAN code.
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\BankAccount\Iban\Country\Turkey;
+
+(new Turkey())->validate('TR330006100519786457841326');
+```
+
+### Failure reasons
+
+- `Type.String` when the validated value is not a string
+- `BankAccount.Iban.Country.Turkey` when the validated value is not a valid Turkish IBAN code
+- `BankAccount.Iban.Checksum` when the validated value's checksum digit is not valid
+
+## UnitedArabEmirates
+
+Validates the input (`string`) to be a valid Emirate IBAN code.
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\BankAccount\Iban\Country\UnitedArabEmirates;
+
+(new UnitedArabEmirates())->validate('AE070331234567890123456');
+```
+
+### Failure reasons
+
+- `Type.String` when the validated value is not a string
+- `BankAccount.Iban.Country.UnitedArabEmirates` when the validated value is not a valid Emirate IBAN code
+- `BankAccount.Iban.Checksum` when the validated value's checksum digit is not valid
+
+## UnitedKingdom
+
+Validates the input (`string`) to be a valid British IBAN code.
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\BankAccount\Iban\Country\UnitedKingdom;
+
+(new UnitedKingdom())->validate('AE070331234567890123456');
+```
+
+### Failure reasons
+
+- `Type.String` when the validated value is not a string
+- `BankAccount.Iban.Country.UnitedKingdom` when the validated value is not a valid British IBAN code
+- `BankAccount.Iban.Checksum` when the validated value's checksum digit is not valid
