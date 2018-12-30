@@ -77,3 +77,6 @@ All implemented validation rules, including their: expected input format, failur
       - [Turkey](https://github.com/HarmonyIO/Validation/wiki/BankAccount#turkey)
       - [UnitedArabEmirates](https://github.com/HarmonyIO/Validation/wiki/BankAccount#unitedarabemirates)
       - [UnitedKingdom](https://github.com/HarmonyIO/Validation/wiki/BankAccount#unitedkingdom)
+    - [Checksum](https://github.com/HarmonyIO/Validation/wiki/BankAccount#checksum)
+    - [Iban](https://github.com/HarmonyIO/Validation/wiki/BankAccount#iban)
+
