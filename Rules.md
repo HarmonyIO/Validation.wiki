@@ -81,3 +81,8 @@ All implemented validation rules, including their: expected input format, failur
     - [Iban](https://github.com/HarmonyIO/Validation/wiki/BankAccount#iban)
 - [Color](https://github.com/HarmonyIO/Validation/wiki/Color)
   - [Hexadecimal](https://github.com/HarmonyIO/Validation/wiki/Color#hexadecimal)
+- [Combinator](https://github.com/HarmonyIO/Validation/wiki/Combinator)
+  - [All](https://github.com/HarmonyIO/Validation/wiki/Combinator#all)
+  - [Any](https://github.com/HarmonyIO/Validation/wiki/Combinator#any)
+  - [AtLeast](https://github.com/HarmonyIO/Validation/wiki/Combinator#atleast)
+  - [Negate](https://github.com/HarmonyIO/Validation/wiki/Combinator#negate)
