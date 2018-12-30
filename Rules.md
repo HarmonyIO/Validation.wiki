@@ -86,3 +86,7 @@ All implemented validation rules, including their: expected input format, failur
   - [Any](https://github.com/HarmonyIO/Validation/wiki/Combinator#any)
   - [AtLeast](https://github.com/HarmonyIO/Validation/wiki/Combinator#atleast)
   - [Negate](https://github.com/HarmonyIO/Validation/wiki/Combinator#negate)
+- [Country](https://github.com/HarmonyIO/Validation/wiki/Country)
+  - [Alpha2Code](https://github.com/HarmonyIO/Validation/wiki/Country#alpha2code)
+  - [Alpha3Code](https://github.com/HarmonyIO/Validation/wiki/Country#alpha3code)
+  - [NumericCode](https://github.com/HarmonyIO/Validation/wiki/Country#numericcode)
