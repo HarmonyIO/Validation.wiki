@@ -79,4 +79,5 @@ All implemented validation rules, including their: expected input format, failur
       - [UnitedKingdom](https://github.com/HarmonyIO/Validation/wiki/BankAccount#unitedkingdom)
     - [Checksum](https://github.com/HarmonyIO/Validation/wiki/BankAccount#checksum)
     - [Iban](https://github.com/HarmonyIO/Validation/wiki/BankAccount#iban)
-
+- [Color](https://github.com/HarmonyIO/Validation/wiki/Color)
+  - [Hexadecimal](https://github.com/HarmonyIO/Validation/wiki/Color#hexadecimal)
