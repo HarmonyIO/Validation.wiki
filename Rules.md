@@ -7,3 +7,6 @@ All implemented validation rules, including their: expected input format, failur
   - [Maximum](https://github.com/HarmonyIO/Validation/wiki/Age#maximum)
   - [Minimum](https://github.com/HarmonyIO/Validation/wiki/Age#minimum)
   - [Range](https://github.com/HarmonyIO/Validation/wiki/Age#range)
+- [BankAccount](https://github.com/HarmonyIO/Validation/wiki/BankAccount)
+  - [Iban](https://github.com/HarmonyIO/Validation/wiki/BankAccount#iban)
+    - [Country](https://github.com/HarmonyIO/Validation/wiki/BankAccount#country)
