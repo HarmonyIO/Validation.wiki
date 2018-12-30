@@ -69,6 +69,8 @@
     - [Turkey](#turkey)
     - [UnitedArabEmirates](#unitedarabemirates)
     - [UnitedKingdom](#unitedkingdom)
+  - [Checksum](#checksum)
+  - [Iban](#iban)
 
 ## Albania
 
@@ -1749,3 +1751,50 @@ use HarmonyIO\Validation\Rule\BankAccount\Iban\Country\UnitedKingdom;
 - `Type.String` when the validated value is not a string
 - `BankAccount.Iban.Country.UnitedKingdom` when the validated value is not a valid British IBAN code
 - `BankAccount.Iban.Checksum` when the validated value's checksum digit is not valid
+
+## Checksum
+
+Validates the input (`string`) to have a valid IBAN checksum
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\BankAccount\Iban\Checksum;
+
+(new Checksum())->validate('AE070331234567890123456');
+```
+
+### Failure reasons
+
+- `Type.String` when the validated value is not a string
+- `BankAccount.Iban.Checksum` when the validated value's checksum digit is not valid
+
+## Iban
+
+Validates the input (`string`) to be a valid IBAN code.  
+Supported IBAN codes are all countries listed above.
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\BankAccount\Iban\Iban;
+
+(new Iban())->validate('AE070331234567890123456');
+```
+
+### Failure reasons
+
+- `Type.String` when the validated value is not a string
+- `BankAccount.Iban.Iban` when the validated value is not a valid IBAN
