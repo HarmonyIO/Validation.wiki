@@ -27,6 +27,13 @@
     - [Germany](#germany)
     - [Greece](#greece)
     - [Greenland](#greenland)
+    - [Guatemala](#guatemala)
+    - [Hungary](#hungary)
+    - [Iceland](#iceland)
+    - [Ireland](#ireland)
+    - [Israel](#israel)
+    - [Italy](#italy)
+    - [Jordan](#jordan)
 
 ## Albania
 
@@ -698,4 +705,172 @@ use HarmonyIO\Validation\Rule\BankAccount\Iban\Country\Greenland;
 
 - `Type.String` when the validated value is not a string
 - `BankAccount.Iban.Country.Greenland` when the validated value is not a valid Greenlandish IBAN code
+- `BankAccount.Iban.Checksum` when the validated value's checksum digit is not valid
+
+## Guatemala
+
+Validates the input (`string`) to be a valid Guatemalan IBAN code.
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\BankAccount\Iban\Country\Guatemala;
+
+(new Guatemala())->validate('GT82TRAJ01020000001210029690');
+```
+
+### Failure reasons
+
+- `Type.String` when the validated value is not a string
+- `BankAccount.Iban.Country.Guatemala` when the validated value is not a valid Guatemalan IBAN code
+- `BankAccount.Iban.Checksum` when the validated value's checksum digit is not valid
+
+## Hungary
+
+Validates the input (`string`) to be a valid Hungarian IBAN code.
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\BankAccount\Iban\Country\Hungary;
+
+(new Hungary())->validate('HU42117730161111101800000000');
+```
+
+### Failure reasons
+
+- `Type.String` when the validated value is not a string
+- `BankAccount.Iban.Country.Hungary` when the validated value is not a valid Hungarian IBAN code
+- `BankAccount.Iban.Checksum` when the validated value's checksum digit is not valid
+
+## Iceland
+
+Validates the input (`string`) to be a valid Icelandic IBAN code.
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\BankAccount\Iban\Country\Iceland;
+
+(new Iceland())->validate('IS140159260076545510730339');
+```
+
+### Failure reasons
+
+- `Type.String` when the validated value is not a string
+- `BankAccount.Iban.Country.Iceland` when the validated value is not a valid Icelandic IBAN code
+- `BankAccount.Iban.Checksum` when the validated value's checksum digit is not valid
+
+## Ireland
+
+Validates the input (`string`) to be a valid Irish IBAN code.
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\BankAccount\Iban\Country\Ireland;
+
+(new Ireland())->validate('IE29AIBK93115212345678');
+```
+
+### Failure reasons
+
+- `Type.String` when the validated value is not a string
+- `BankAccount.Iban.Country.Ireland` when the validated value is not a valid Irish IBAN code
+- `BankAccount.Iban.Checksum` when the validated value's checksum digit is not valid
+
+## Israel
+
+Validates the input (`string`) to be a valid Israeli IBAN code.
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\BankAccount\Iban\Country\Israel;
+
+(new Israel())->validate('IL620108000000099999999');
+```
+
+### Failure reasons
+
+- `Type.String` when the validated value is not a string
+- `BankAccount.Iban.Country.Israel` when the validated value is not a valid Israeli IBAN code
+- `BankAccount.Iban.Checksum` when the validated value's checksum digit is not valid
+
+## Italy
+
+Validates the input (`string`) to be a valid Italian IBAN code.
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\BankAccount\Iban\Country\Italy;
+
+(new Italy())->validate('IT60X0542811101000000123456');
+```
+
+### Failure reasons
+
+- `Type.String` when the validated value is not a string
+- `BankAccount.Iban.Country.Italy` when the validated value is not a valid Italian IBAN code
+- `BankAccount.Iban.Checksum` when the validated value's checksum digit is not valid
+
+## Jordan
+
+Validates the input (`string`) to be a valid Jordanian IBAN code.
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\BankAccount\Iban\Country\Jordan;
+
+(new Jordan())->validate('JO94CBJO0010000000000131000302');
+```
+
+### Failure reasons
+
+- `Type.String` when the validated value is not a string
+- `BankAccount.Iban.Country.Jordan` when the validated value is not a valid Jordanian IBAN code
 - `BankAccount.Iban.Checksum` when the validated value's checksum digit is not valid
