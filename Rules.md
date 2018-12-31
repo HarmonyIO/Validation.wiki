@@ -131,3 +131,8 @@ All implemented validation rules, including their: expected input format, failur
   - [Directory](https://github.com/HarmonyIO/Validation/wiki/FileSystem#directory)
   - [Exist](https://github.com/HarmonyIO/Validation/wiki/FileSystem#exists)
   - [File](https://github.com/HarmonyIO/Validation/wiki/FileSystem#file)
+- [GeoLocation](https://github.com/HarmonyIO/Validation/wiki/GeoLocation)
+  - [Latitude](https://github.com/HarmonyIO/Validation/wiki/GeoLocation#latitude)
+  - [LatitudeRange](https://github.com/HarmonyIO/Validation/wiki/GeoLocation#latituderange)
+  - [Longitude](https://github.com/HarmonyIO/Validation/wiki/GeoLocation#longitude)
+  - [LongitudeRange](https://github.com/HarmonyIO/Validation/wiki/GeoLocation#longituderange)
