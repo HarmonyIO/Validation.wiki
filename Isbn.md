@@ -18,9 +18,15 @@ Available since: 1.0.0
 ```php
 <?php declare(strict_types);
 
+use Amp\Artax\DefaultClient;
+use Amp\Redis\Client;
+use HarmonyIO\Cache\Provider\Redis;
+use HarmonyIO\HttpClient\Client\ArtaxClient;
 use HarmonyIO\Validation\Rule\Isbn\Exists;
 
-(new Exists())->validate('9788970137506');
+$httpClient = new ArtaxClient(new DefaultClient(), new Redis(new Client('tcp://127.0.0.1:6379')));
+
+(new Exists($httpClient, 'google books api key'))->validate('9788970137506');
 ```
 
 *Note: The ISBN results are cached for 7 days.*
