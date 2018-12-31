@@ -102,3 +102,28 @@ All implemented validation rules, including their: expected input format, failur
 - [Email](https://github.com/HarmonyIO/Validation/wiki/Email)
   - [NativeEmailAddress](https://github.com/HarmonyIO/Validation/wiki/Email#nativeemailaddress)
   - [RfcEmailAddress](https://github.com/HarmonyIO/Validation/wiki/Email#rfcemailaddress)
+-[File](https://github.com/HarmonyIO/Validation/wiki/File)
+  - Image
+    - Type
+      - Svg
+        - [ValidAttributes](https://github.com/HarmonyIO/Validation/wiki/File#validattributes)
+        - [ValidElements](https://github.com/HarmonyIO/Validation/wiki/File#validelements)
+      - [Bmp](https://github.com/HarmonyIO/Validation/wiki/File#bmp)
+      - [GIf](https://github.com/HarmonyIO/Validation/wiki/File#gif)
+      - [Jpeg](https://github.com/HarmonyIO/Validation/wiki/File#jpeg)
+      - [Png](https://github.com/HarmonyIO/Validation/wiki/File#png)
+      - [Svg](https://github.com/HarmonyIO/Validation/wiki/File#svg)
+    - [AspectRatio](https://github.com/HarmonyIO/Validation/wiki/File#aspectratio)
+    - [Image](https://github.com/HarmonyIO/Validation/wiki/File#image)
+    - [Landscape](https://github.com/HarmonyIO/Validation/wiki/File#landscape)
+    - [MaximumHeight](https://github.com/HarmonyIO/Validation/wiki/File#maximumheight)
+    - [MaximumWidth](https://github.com/HarmonyIO/Validation/wiki/File#maximumwidth)
+    - [MinimumHeight](https://github.com/HarmonyIO/Validation/wiki/File#minimumheight)
+    - [MinimumWidth](https://github.com/HarmonyIO/Validation/wiki/File#minimumwidth)
+    - [Portrait](https://github.com/HarmonyIO/Validation/wiki/File#portrait)
+  - Integrity
+    - [Md5](https://github.com/HarmonyIO/Validation/wiki/File#md5)
+    - [Sha1](https://github.com/HarmonyIO/Validation/wiki/File#sha1)
+  - [MaximumSize](https://github.com/HarmonyIO/Validation/wiki/File#maximumsize)
+  - [MimeType](https://github.com/HarmonyIO/Validation/wiki/File#mimetype)
+  - [MinimumSize](https://github.com/HarmonyIO/Validation/wiki/File#minimumsize)
