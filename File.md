@@ -18,6 +18,12 @@
   - [MinimumHeight](#minimumheight)
   - [MinimumWidth](#minimumwidth)
   - [Portrait](#portrait)
+- Integrity
+  - [Md5](#md5)
+  - [Sha1](#sha1)
+- [MaximumSize](#maximumsize)
+- [MimeType](#mimetype)
+- [MinimumSize](#minimumsize)
 
 ## ValidAttributes
 
@@ -396,3 +402,123 @@ use HarmonyIO\Validation\Rule\File\Image\Portrait;
 - `FileSystem.File` when the validated file does not exist
 - `File.Image.Image` when the validated file is not an image
 - `File.Image.Portrait` when the validated file does not have portrait orientation
+
+## Md5
+
+Validates the input file (`string` of file path) to match the supplied hash (`string`).
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\File\Integrity\Md5;
+
+(new Md5('13148717F8FAA9037F37D28971DFC219'))->validate('/path/to/a/file.txt');
+```
+
+### Failure reasons
+
+- `Type.String` when the input valid is not a string
+- `FileSystem.File` when the validated file does not exist
+- `File.Integrity.Md5` when the validated file does not match the supplied hash
+
+## Sha1
+
+Validates the input file (`string` of file path) to match the supplied hash (`string`).
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\File\Integrity\Sha1;
+
+(new Sha1('DD74D182C641E4C78502D863B44D0AEFF1575E54'))->validate('/path/to/a/file.txt');
+```
+
+### Failure reasons
+
+- `Type.String` when the input valid is not a string
+- `FileSystem.File` when the validated file does not exist
+- `File.Integrity.Sha1` when the validated file does not match the supplied hash
+
+## MaximumSize
+
+Validates the input file (`string` of file path) to be smaller or exactly maximum size (`int`) in bytes.
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\File\MaximumSize;
+
+(new MaximumSize('1024'))->validate('/path/to/a/file.txt');
+```
+
+### Failure reasons
+
+- `Type.String` when the input valid is not a string
+- `FileSystem.File` when the validated file does not exist
+- `File.MaximumSize` when the validated file is bigger than the maximum size
+
+## MimeType
+
+Validates the input file (`string` of file path) to be of mime type (`string`).
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\File\MimeType;
+
+(new MimeType('text/plain'))->validate('/path/to/a/file.txt');
+```
+
+### Failure reasons
+
+- `Type.String` when the input valid is not a string
+- `FileSystem.File` when the validated file does not exist
+- `File.MimeType` when the validated file does not match the mime-type
+
+## MinimumSize
+
+Validates the input file (`string` of file path) to be bigger or exactly minimum size (`int`) in bytes.
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\File\MinimumSize;
+
+(new MinimumSize('1024'))->validate('/path/to/a/file.txt');
+```
+
+### Failure reasons
+
+- `Type.String` when the input valid is not a string
+- `FileSystem.File` when the validated file does not exist
+- `File.MinimumSize` when the validated file is smaller than the maximum size
