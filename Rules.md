@@ -142,3 +142,8 @@ All implemented validation rules, including their: expected input format, failur
 - [In](https://github.com/HarmonyIO/Validation/wiki/In)
   - [Blacklist](https://github.com/HarmonyIO/Validation/wiki/In#blacklist)
   - [Whitelist](https://github.com/HarmonyIO/Validation/wiki/In#whitelist)
+- [Isbn](https://github.com/HarmonyIO/Validation/wiki/Isbn)
+  - [Exists](https://github.com/HarmonyIO/Validation/wiki/Isbn#exists)
+  - [Isbn](https://github.com/HarmonyIO/Validation/wiki/Isbn#isbn)
+  - [Isbn10](https://github.com/HarmonyIO/Validation/wiki/Isbn#isbn10)
+  - [Isbn13](https://github.com/HarmonyIO/Validation/wiki/Isbn#isbn13)
