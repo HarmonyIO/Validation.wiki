@@ -127,3 +127,7 @@ All implemented validation rules, including their: expected input format, failur
   - [MaximumSize](https://github.com/HarmonyIO/Validation/wiki/File#maximumsize)
   - [MimeType](https://github.com/HarmonyIO/Validation/wiki/File#mimetype)
   - [MinimumSize](https://github.com/HarmonyIO/Validation/wiki/File#minimumsize)
+- [FileSystem](https://github.com/HarmonyIO/Validation/wiki/FileSystem)
+  - [Directory](https://github.com/HarmonyIO/Validation/wiki/FileSystem#directory)
+  - [Exist](https://github.com/HarmonyIO/Validation/wiki/FileSystem#exists)
+  - [File](https://github.com/HarmonyIO/Validation/wiki/FileSystem#file)
