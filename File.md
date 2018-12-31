@@ -10,6 +10,14 @@
     - [Jpeg](#jpeg)
     - [Png](#png)
     - [Svg](#svg)
+  - [AspectRatio](#aspectratio)
+  - [Image](#image)
+  - [Landscape](#landscape)
+  - [MaximumHeight](#maximumheight)
+  - [MaximumWidth](#maximumwidth)
+  - [MinimumHeight](#minimumheight)
+  - [MinimumWidth](#minimumwidth)
+  - [Portrait](#portrait)
 
 ## ValidAttributes
 
@@ -190,3 +198,201 @@ use HarmonyIO\Validation\Rule\File\Image\Type\Svg;
 - `File.Image.Type.Svg.ValidElements` when the validated file does not contain valid XML
 - `File.Image.Type.Svg.ValidElements` when the validated file contains invalid SVG elements
 
+## AspectRatio
+
+Validates the input file (`string` of file path) to have a specific aspect ratio as defined in the constructor (`string` `{x}:{y}`).
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\File\Image\AspectRatio;
+
+(new AspectRatio('4:3'))->validate('/path/to/an/image.png');
+```
+
+### Failure reasons
+
+- `Type.String` when the input valid is not a string
+- `FileSystem.File` when the validated file does not exist
+- `File.Image.Image` when the validated file is not an image
+- `File.Image.AspectRatio` when the image does not match the specific aspect ratio
+
+## Image
+
+Validates the input file (`string` of file path) to have be an image.
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\File\Image\Image;
+
+(new Image())->validate('/path/to/an/image.png');
+```
+
+### Failure reasons
+
+- `Type.String` when the input valid is not a string
+- `FileSystem.File` when the validated file does not exist
+- `File.Image.Image` when the validated file is not an image
+
+## Landscape
+
+Validates the input file (`string` of file path) to be an image in landscape orientation.
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\File\Image\Landscape;
+
+(new Landscape())->validate('/path/to/an/image.png');
+```
+
+### Failure reasons
+
+- `Type.String` when the input valid is not a string
+- `FileSystem.File` when the validated file does not exist
+- `File.Image.Image` when the validated file is not an image
+- `File.Image.Landscape` when the validated file does not have landscape orientation
+
+## MaximumHeight
+
+Validates the input file (`string` of file path) to be an image smaller than or exactly maximum height (`int`).
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\File\Image\MaximumHeight;
+
+(new MaximumHeight(200))->validate('/path/to/an/image.png');
+```
+
+### Failure reasons
+
+- `Type.String` when the input valid is not a string
+- `FileSystem.File` when the validated file does not exist
+- `File.Image.Image` when the validated file is not an image
+- `File.Image.MaximumHeight` when the validated file is taller than the maximum height
+
+## MaximumWidth
+
+Validates the input file (`string` of file path) to be an image smaller than or exactly maximum width (`int`).
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\File\Image\MaximumWidth;
+
+(new MaximumWidth(400))->validate('/path/to/an/image.png');
+```
+
+### Failure reasons
+
+- `Type.String` when the input valid is not a string
+- `FileSystem.File` when the validated file does not exist
+- `File.Image.Image` when the validated file is not an image
+- `File.Image.MaximumWidth` when the validated file is longer than the maximum width
+
+## MinimumHeight
+
+Validates the input file (`string` of file path) to be an image larger than or exactly minimum height (`int`).
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\File\Image\MinimumHeight;
+
+(new MinimumHeight(200))->validate('/path/to/an/image.png');
+```
+
+### Failure reasons
+
+- `Type.String` when the input valid is not a string
+- `FileSystem.File` when the validated file does not exist
+- `File.Image.Image` when the validated file is not an image
+- `File.Image.MinimumHeight` when the validated file is smaller than the minimum height
+
+## MinimumWidth
+
+Validates the input file (`string` of file path) to be an image larger than or exactly minimum width (`int`).
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\File\Image\MinimumWidth;
+
+(new MinimumWidth(400))->validate('/path/to/an/image.png');
+```
+
+### Failure reasons
+
+- `Type.String` when the input valid is not a string
+- `FileSystem.File` when the validated file does not exist
+- `File.Image.Image` when the validated file is not an image
+- `File.Image.MinimumWidth` when the validated file is smaller than the minimum width
+
+## Portrait
+
+Validates the input file (`string` of file path) to be an image in portrait orientation.
+
+### Version information
+
+Available since: 1.0.0
+
+### Usage
+
+```php
+<?php declare(strict_types);
+
+use HarmonyIO\Validation\Rule\File\Image\Portrait;
+
+(new Portrait())->validate('/path/to/an/image.png');
+```
+
+### Failure reasons
+
+- `Type.String` when the input valid is not a string
+- `FileSystem.File` when the validated file does not exist
+- `File.Image.Image` when the validated file is not an image
+- `File.Image.Portrait` when the validated file does not have portrait orientation
