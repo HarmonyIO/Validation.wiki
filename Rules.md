@@ -147,3 +147,5 @@ All implemented validation rules, including their: expected input format, failur
   - [Isbn](https://github.com/HarmonyIO/Validation/wiki/Isbn#isbn)
   - [Isbn10](https://github.com/HarmonyIO/Validation/wiki/Isbn#isbn10)
   - [Isbn13](https://github.com/HarmonyIO/Validation/wiki/Isbn#isbn13)
+- [NationalId](https://github.com/HarmonyIO/Validation/wiki/NationalId)
+  - [Bsn](https://github.com/HarmonyIO/Validation/wiki/NationalId#bsn)
