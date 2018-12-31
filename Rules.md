@@ -136,3 +136,6 @@ All implemented validation rules, including their: expected input format, failur
   - [LatitudeRange](https://github.com/HarmonyIO/Validation/wiki/GeoLocation#latituderange)
   - [Longitude](https://github.com/HarmonyIO/Validation/wiki/GeoLocation#longitude)
   - [LongitudeRange](https://github.com/HarmonyIO/Validation/wiki/GeoLocation#longituderange)
+- [Hash](https://github.com/HarmonyIO/Validation/wiki/Hash)
+  - [HashMatches](https://github.com/HarmonyIO/Validation/wiki/Hash#hashmatches)
+  - [PasswordMatches](https://github.com/HarmonyIO/Validation/wiki/Hash#passwordmatches)
