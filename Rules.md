@@ -139,3 +139,6 @@ All implemented validation rules, including their: expected input format, failur
 - [Hash](https://github.com/HarmonyIO/Validation/wiki/Hash)
   - [HashMatches](https://github.com/HarmonyIO/Validation/wiki/Hash#hashmatches)
   - [PasswordMatches](https://github.com/HarmonyIO/Validation/wiki/Hash#passwordmatches)
+- [In](https://github.com/HarmonyIO/Validation/wiki/In)
+  - [Blacklist](https://github.com/HarmonyIO/Validation/wiki/In#blacklist)
+  - [Whitelist](https://github.com/HarmonyIO/Validation/wiki/In#whitelist)
