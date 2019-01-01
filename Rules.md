@@ -210,3 +210,7 @@ All implemented validation rules, including their: expected input format, failur
   - [Version3](https://github.com/HarmonyIO/Validation/wiki/Uuid#version3)
   - [Version4](https://github.com/HarmonyIO/Validation/wiki/Uuid#version4)
   - [Version5](https://github.com/HarmonyIO/Validation/wiki/Uuid#version5)
+- [VideoService](https://github.com/HarmonyIO/Validation/wiki/VideoService)
+  - YouTube
+    - [VideoId](https://github.com/HarmonyIO/Validation/wiki/VideoService#videoid)
+    - [VideoUrl](https://github.com/HarmonyIO/Validation/wiki/VideoService#videourl)
