@@ -15,10 +15,18 @@ Available since: 1.0.0
 ```php
 <?php declare(strict_types);
 
+use Amp\Artax\DefaultClient;
+use Amp\Redis\Client;
+use HarmonyIO\Cache\Provider\Redis;
+use HarmonyIO\HttpClient\Client\ArtaxClient;
 use HarmonyIO\Validation\Rule\Security\NotPwnedPassword;
 
-(new NotPwnedPassword(6))->validate('password');
+$httpClient = new ArtaxClient(new DefaultClient(), new Redis(new Client('tcp://127.0.0.1:6379')));
+
+(new NotPwnedPassword($httpClient, 6))->validate('password');
 ```
+
+*Note: the HIBP results are cached for 1 hour.*
 
 ### Failure reasons
 
