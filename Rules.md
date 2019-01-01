@@ -177,3 +177,8 @@ All implemented validation rules, including their: expected input format, failur
   - [Regex](https://github.com/HarmonyIO/Validation/wiki/Pattern#regex)
 - [Security](https://github.com/HarmonyIO/Validation/wiki/Security)
   - [NotPwnedPassword](https://github.com/HarmonyIO/Validation/wiki/Security#notpwnedpassword)
+- [Set](https://github.com/HarmonyIO/Validation/wiki/Set)
+  - [Countable](https://github.com/HarmonyIO/Validation/wiki/Set#countable)
+  - [LengthRange](https://github.com/HarmonyIO/Validation/wiki/Set#lengthrange)
+  - [MaximumLength](https://github.com/HarmonyIO/Validation/wiki/Set#maximumlength)
+  - [MinimumLength](https://github.com/HarmonyIO/Validation/wiki/Set#minimumlength)
