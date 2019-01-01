@@ -175,3 +175,5 @@ All implemented validation rules, including their: expected input format, failur
   - [Range](https://github.com/HarmonyIO/Validation/wiki/Numeric#range)
 - [Pattern](https://github.com/HarmonyIO/Validation/wiki/Pattern)
   - [Regex](https://github.com/HarmonyIO/Validation/wiki/Pattern#regex)
+- [Security](https://github.com/HarmonyIO/Validation/wiki/Security)
+  - [NotPwnedPassword](https://github.com/HarmonyIO/Validation/wiki/Security#notpwnedpassword)
