@@ -102,7 +102,7 @@ All implemented validation rules, including their: expected input format, failur
 - [Email](https://github.com/HarmonyIO/Validation/wiki/Email)
   - [NativeEmailAddress](https://github.com/HarmonyIO/Validation/wiki/Email#nativeemailaddress)
   - [RfcEmailAddress](https://github.com/HarmonyIO/Validation/wiki/Email#rfcemailaddress)
--[File](https://github.com/HarmonyIO/Validation/wiki/File)
+- [File](https://github.com/HarmonyIO/Validation/wiki/File)
   - Image
     - Type
       - Svg
@@ -149,3 +149,18 @@ All implemented validation rules, including their: expected input format, failur
   - [Isbn13](https://github.com/HarmonyIO/Validation/wiki/Isbn#isbn13)
 - [NationalId](https://github.com/HarmonyIO/Validation/wiki/NationalId)
   - [Bsn](https://github.com/HarmonyIO/Validation/wiki/NationalId#bsn)
+- [Network](https://github.com/HarmonyIO/Validation/wiki/Network)
+  - Dns
+    - [MxRecord](https://github.com/HarmonyIO/Validation/wiki/Network#mxrecord)
+    - [RecordExists](https://github.com/HarmonyIO/Validation/wiki/Network#recordexists)
+  - Domain
+    - [Tld](https://github.com/HarmonyIO/Validation/wiki/Network#tld)
+  - IpAddress
+    - [InCidrRange](https://github.com/HarmonyIO/Validation/wiki/Network#incidrrange)
+    - [Ipv4](https://github.com/HarmonyIO/Validation/wiki/Network#ipv4)
+    - [Ipv6](https://github.com/HarmonyIO/Validation/wiki/Network#ipv6)
+    - [NotInPrivateRange](https://github.com/HarmonyIO/Validation/wiki/Network#notinprivaterange)
+    - [NotInReservedRange](https://github.com/HarmonyIO/Validation/wiki/Network#notinreservedrange)
+  - Url
+    - [OkResponse](https://github.com/HarmonyIO/Validation/wiki/Network#okresponse)
+    - [Url](https://github.com/HarmonyIO/Validation/wiki/Network#url)
