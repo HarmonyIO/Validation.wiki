@@ -164,3 +164,12 @@ All implemented validation rules, including their: expected input format, failur
   - Url
     - [OkResponse](https://github.com/HarmonyIO/Validation/wiki/Network#okresponse)
     - [Url](https://github.com/HarmonyIO/Validation/wiki/Network#url)
+- [Numeric](https://github.com/HarmonyIO/Validation/wiki/Numeric)
+  - [FloatType](https://github.com/HarmonyIO/Validation/wiki/Numeric#floattype)
+  - [Integer](https://github.com/HarmonyIO/Validation/wiki/Numeric#integer)
+  - [Maximum](https://github.com/HarmonyIO/Validation/wiki/Numeric#maximum)
+  - [Minimum](https://github.com/HarmonyIO/Validation/wiki/Numeric#minimum)
+  - [Negative](https://github.com/HarmonyIO/Validation/wiki/Numeric#negative)
+  - [NumericType](https://github.com/HarmonyIO/Validation/wiki/Numeric#numerictype)
+  - [Positive](https://github.com/HarmonyIO/Validation/wiki/Numeric#positive)
+  - [Range](https://github.com/HarmonyIO/Validation/wiki/Numeric#range)
