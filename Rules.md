@@ -173,3 +173,5 @@ All implemented validation rules, including their: expected input format, failur
   - [NumericType](https://github.com/HarmonyIO/Validation/wiki/Numeric#numerictype)
   - [Positive](https://github.com/HarmonyIO/Validation/wiki/Numeric#positive)
   - [Range](https://github.com/HarmonyIO/Validation/wiki/Numeric#range)
+- [Pattern](https://github.com/HarmonyIO/Validation/wiki/Pattern)
+  - [Regex](https://github.com/HarmonyIO/Validation/wiki/Pattern#regex)
